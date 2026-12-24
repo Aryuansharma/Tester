@@ -1,4 +1,4 @@
-# QA Engineer Portfolio — Interactive Storytelling Website
+# Q-A Engineer Portfolio — Interactive Storytelling Website
 
 A creative, responsive portfolio website designed to showcase a Quality Assurance Engineer's professional journey through a sequence of visually engaging, themed sections.
 
