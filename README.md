@@ -1,6 +1,6 @@
 # Q-A Engineer Portfolio — Interactive Storytelling Website
 
-A creative, responsive portfolio website designed to showcase a Quality Assurance Engineer's professional journey through a sequence of visually engaging, themed sections.
+A creative, responsive portfolio website designed to showcase a Quality-Assurance Engineer's professional journey through a sequence of visually engaging, themed sections.
 
 Built with **HTML5, Tailwind CSS, and custom CSS**, the project transforms a traditional portfolio into an immersive scrolling experience inspired by illustrated environments, playful card layouts, and modern web design.
 
